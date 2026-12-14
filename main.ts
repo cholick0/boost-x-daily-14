@@ -114,7 +114,7 @@ function main(): void {
   }
   const body = JSON.stringify({ posts: normalized }, null, 2) + "\n";
   writeFileSync(join(outDir, "POSTS.json"), body, "utf8");
-  console.log(`wrote ${normalized.length} post(s) to ${join(outDir, "POSTS.json")}`);
+  // Success is silent: exit code 0 and the written file say it all.
 }
 
 main();
